@@ -21,7 +21,7 @@ Spatial geometric transformations (e.g., rotations or diffeomorphisms) act on pi
 
 - **Group & Action Instances:** `Group (LocalAffine X)`, `Group (LocalNonlinear X)` (via `Pi.group`), `MulAction (LocalAffine X) (X → ℝ)`, `MulAction (LocalNonlinear X) (X → ℝ)`.
 - **Group Embedding:** `LocalAffine.toNonlinearHom : LocalAffine X →* LocalNonlinear X` is an injective group homomorphism (`LocalAffine.toNonlinear_injective`) compatible with image action (`LocalAffine.toNonlinear_act`).
-- **Semidirect Interaction:** Spatially varying contrast actions do not commute with spatial coordinate warps, obeying `geomAct_localNonlinear_comm`, whereas global contrast transforms commute (`geomAct_globalNonlinear_comm`).
+- **Interaction with Spatial Coordinate Warps (`geomAct_localNonlinear_comm`):** Proves the interaction identity $\text{geomAct}(\sigma, h \cdot I) = (x \mapsto h(\sigma^{-1} x)) \cdot \text{geomAct}(\sigma, I)$, while global contrast transforms commute (`geomAct_globalNonlinear_comm`). *Note:* A full `SemidirectProduct` group structure on $\text{Equiv.Perm } X \ltimes \text{LocalNonlinear } X$ is **not** constructed in this formalization; only the action-level commutation/conjugation identity is proved.
 - **Stabilizer Obstruction:** `stabilizer_obstruction` and `no_equivariant_extractor_of_fixed_image_free_rep` show nontrivial equivariant extractors cannot exist unconditionally on fixed images.
 - **Faithfulness vs. Single-Image Non-Identifiability:** `FaithfulSMul` holds on the full space `X → ℝ`, but `single_image_not_identifiable` proves distinct transforms can coincide on a single non-constant image.
 - **Counterexamples (`ContrastCounterexamples/Main.lean`):**

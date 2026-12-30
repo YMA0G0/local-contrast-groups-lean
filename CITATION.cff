@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "local-contrast-groups-lean"
+authors:
+  - family-names: Magdy
+    given-names: Youssef
+license: MIT
+repository-code: "https://github.com/YMA0G0/local-contrast-groups-lean"

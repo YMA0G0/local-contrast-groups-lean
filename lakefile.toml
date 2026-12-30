@@ -1,0 +1,39 @@
+name = "LocalContrastGroup"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["LocalAffine", "LocalNonlinear", "Representations", "Regularity", "ContrastCounterexamples", "local_contrast_group"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "4e95ee4ac15186b07df57fe603d8961511ff78a0"
+
+[[lean_lib]]
+name = "LocalAffine"
+globs = ["LocalAffine.+"]
+
+[[lean_lib]]
+name = "LocalNonlinear"
+globs = ["LocalNonlinear.+"]
+
+[[lean_lib]]
+name = "Representations"
+globs = ["Representations.+"]
+
+[[lean_lib]]
+name = "Regularity"
+globs = ["Regularity.+"]
+
+[[lean_lib]]
+name = "ContrastCounterexamples"
+globs = ["ContrastCounterexamples.+"]
+
+[[lean_exe]]
+name = "local_contrast_group"
+root = "Main"
